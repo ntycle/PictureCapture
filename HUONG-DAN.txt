@@ -1,0 +1,32 @@
+PICTURECAPTURE - Chụp, đánh dấu, dán vào chat
+
+1. Mở PictureCapture.exe (chạy ở khay hệ thống, cạnh đồng hồ).
+2. Nhấn Ctrl+Shift+Z, kéo chuột chọn vùng.
+3. Vẽ mũi tên, khung, chữ... rồi nhấn Enter để chép.
+4. Nhấn Ctrl+V trong ô chat.
+
+CÔNG CỤ
+1 Chọn/dời/sửa   2 Bút   3 Đường thẳng   4 Mũi tên   5 Khung
+6 Elip   7 Dạ quang   8 Chữ   9 Đánh số   0 Làm mờ
+
+PHÍM TẮT KHI ĐANG CHỤP
+Enter hoặc Ctrl+C     Chép ảnh và đóng
+Ctrl+Enter            Chép ngay cả khi đang gõ chữ
+Ctrl+S                Lưu PNG vào thư mục ảnh
+Ctrl+Z / Ctrl+Y       Hoàn tác / làm lại
+Ctrl+A                Chọn cả màn hình đang trỏ chuột
+Giữ Shift khi vẽ      Hình vuông, tròn, đường thẳng ngay ngắn
+Lăn chuột             Đổi độ dày nét / cỡ chữ
+Delete                Xoá hình đang chọn (công cụ 1)
+Esc                   Thoát
+
+Khi gõ chữ: Enter để xong, Shift+Enter để xuống dòng.
+Nhấp lại vào chữ (công cụ 8) để sửa.
+
+ĐỔI PHÍM TẮT: nhấp phải biểu tượng ở khay > Cài đặt > Đổi phím.
+MỞ CỬA SỔ: nhấp đúp file exe hoặc biểu tượng ở khay (chỉ có một bản chạy).
+Biểu tượng ở khay: nhấp một lần để chụp, nhấp phải để mở menu.
+CHẠY CÙNG WINDOWS: Cài đặt > đánh dấu "Khởi động cùng Windows" (có cả trong menu khay).
+MANG SANG MÁY KHÁC: thoát ứng dụng rồi chép cả thư mục này.
+  Mỗi máy cần tự bật "Khởi động cùng Windows" một lần.
+  Trước khi xoá ứng dụng, hãy bỏ đánh dấu mục này.
