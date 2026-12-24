@@ -4,6 +4,10 @@
 
 Dành cho Windows 10 và 11 (64-bit). Chỉ khoảng 0,5MB - Rust
 
+![UniCap đang chụp: vùng chọn có khung đỏ, mũi tên, ghi chú, số thứ tự và cột số điện thoại đã làm mờ](gioi-thieu.png)
+
+*Giao diện khi đang chụp. Số liệu trong ảnh là dữ liệu mẫu.*
+
 ## Cách dùng
 
 1. Giải nén file zip, mở `UniCap.exe`. Ứng dụng chạy ở khay hệ thống, cạnh đồng hồ.
@@ -48,4 +52,7 @@ Xem đầy đủ trong [HUONG-DAN.txt](HUONG-DAN.txt).
 ## English
 
 UniCap is a small, free screenshot tool for Windows 10/11. Press `Ctrl+Shift+Z`, select an area, add arrows, boxes, text or numbers, press `Enter` to copy, then paste it into your chat. No installation needed. Click **English** in Settings to switch the language.
+
+
+
 
