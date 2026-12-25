@@ -9,6 +9,7 @@ Miễn phí, nhỏ gọn, không cần cài đặt.
 
 ![Phiên bản](https://img.shields.io/badge/phi%C3%AAn_b%E1%BA%A3n-1.1.0-1E88E5)
 ![Windows](https://img.shields.io/badge/Windows-10_%7C_11-0078D4)
+![macOS](https://img.shields.io/badge/macOS-beta-555555)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-beta-E95420)
 ![Linux Mint](https://img.shields.io/badge/Linux_Mint-beta-69A84F)
 
@@ -25,17 +26,26 @@ Miễn phí, nhỏ gọn, không cần cài đặt.
 | Hệ điều hành | File tải | Dung lượng |
 |---|---|---|
 | **Windows** 10, 11 (64-bit) | [**UniCap.zip**](https://github.com/ntycle/UniCap/raw/main/UniCap.zip) | 0,2 MB |
+| **macOS** 11 trở lên, Apple Silicon và Intel *(beta)* | [**UniCap-macOS.zip**](https://github.com/ntycle/UniCap/raw/main/UniCap-macOS.zip) | 1,5 MB |
 | **Ubuntu** 22.04, 24.04, 26.04 *(beta)* | [**UniCap-Ubuntu.tar.gz**](https://github.com/ntycle/UniCap/raw/main/UniCap-Ubuntu.tar.gz) | 0,9 MB |
 | **Linux Mint** 21.3, 22, 27 *(beta)* | [**UniCap-LinuxMint.tar.gz**](https://github.com/ntycle/UniCap/raw/main/UniCap-LinuxMint.tar.gz) | 0,9 MB |
 
-Bản Linux dành cho máy Intel/AMD 64-bit và đang thử nghiệm. Gặp lỗi, bạn báo giúp tại [Issues](https://github.com/ntycle/UniCap/issues).
+Bản macOS và Linux đang thử nghiệm. Bản macOS đã chạy thử trên macOS 15 và 26. Bản Linux dành cho máy Intel/AMD 64-bit. Gặp lỗi, bạn báo giúp tại [Issues](https://github.com/ntycle/UniCap/issues).
 
 ## Cách dùng
 
-1. **Mở ứng dụng.** Giải nén file tải về, rồi mở `UniCap.exe` (Windows) hoặc nhấp đúp file `UniCap` (Linux).
+1. **Mở ứng dụng.** Giải nén file tải về, rồi mở `UniCap.exe` (Windows) hoặc nhấp đúp `UniCap` (macOS, Linux). Trên macOS, xem [cách mở lần đầu](#mở-lần-đầu-trên-macos).
 2. **Chụp.** Nhấn `Ctrl+Shift+Z`, kéo chuột chọn vùng.
 3. **Đánh dấu.** Thêm mũi tên, khung, chữ, số thứ tự...
-4. **Gửi.** Nhấn `Enter` để chép, rồi `Ctrl+V` vào ô chat.
+4. **Gửi.** Nhấn `Enter` để chép, rồi `Ctrl+V` vào ô chat (macOS: `Cmd+V`).
+
+### Mở lần đầu trên macOS
+
+macOS chặn ứng dụng chưa đăng ký với Apple và yêu cầu cấp quyền chụp màn hình. Bạn chỉ cần làm một lần:
+
+1. Kéo `UniCap` vào thư mục **Applications** rồi nhấp đúp. Khi macOS báo chặn, bấm **Done**.
+2. Mở **System Settings > Privacy & Security**, kéo xuống dưới, bấm **Open Anyway**.
+3. Trong cửa sổ UniCap, bấm **Mở trang cấp quyền**, bật UniCap trong danh sách, rồi quay lại bấm **Mở lại UniCap**.
 
 ## Tính năng
 
@@ -61,6 +71,8 @@ Bản Linux dành cho máy Intel/AMD 64-bit và đang thử nghiệm. Gặp lỗ
 | Lăn chuột | Đổi độ dày nét, cỡ chữ |
 | `Esc` | Thoát |
 
+Trên macOS, dùng `Cmd` thay cho `Ctrl` trong bảng này. Phím bắt đầu chụp vẫn là `Ctrl+Shift+Z`.
+
 Hướng dẫn đầy đủ nằm trong file `HUONG-DAN.txt` của mỗi bản tải về.
 
 ## Hỏi đáp
@@ -83,7 +95,7 @@ Bấm **Allow** ở lần chụp đầu tiên. Riêng Ubuntu 22.04 hỏi **Share
 <summary><b>Ảnh lưu ở đâu?</b></summary>
 <br>
 
-Trong thư mục `Screenshots` cạnh ứng dụng. Bạn đổi được trong Cài đặt.
+Trong thư mục `Screenshots` cạnh ứng dụng; trên macOS là `Pictures/UniCap`. Bạn đổi được trong Cài đặt.
 </details>
 
 <details>
@@ -98,6 +110,7 @@ Trên thanh tiêu đề của cửa sổ Cài đặt.
 <br>
 
 - **Windows:** tắt "Khởi động cùng Windows" nếu đã bật, thoát ứng dụng rồi xoá thư mục.
+- **macOS:** tắt "Khởi động cùng máy" nếu đã bật, thoát UniCap từ thanh menu rồi xoá ứng dụng.
 - **Linux:** chạy `./UniCap --uninstall` rồi xoá thư mục.
 </details>
 
@@ -105,7 +118,7 @@ Trên thanh tiêu đề của cửa sổ Cài đặt.
 
 **1.1.0** (25/12/2026)
 
-- Thêm bản cho Ubuntu và Linux Mint (beta)
+- Thêm bản cho macOS, Ubuntu và Linux Mint (beta)
 - Hiện số phiên bản trên cửa sổ Cài đặt và trong thuộc tính file
 
 **1.0**
@@ -114,7 +127,7 @@ Trên thanh tiêu đề của cửa sổ Cài đặt.
 
 ## English
 
-UniCap is a small, free screenshot tool for Windows 10/11, with beta versions for Ubuntu and Linux Mint. Press `Ctrl+Shift+Z`, select an area, add arrows, boxes, text or numbers, press `Enter` to copy, then paste it into your chat. No installation needed. Click **English** in Settings to switch the language.
+UniCap is a small, free screenshot tool for Windows 10/11, with beta versions for macOS, Ubuntu and Linux Mint. Press `Ctrl+Shift+Z`, select an area, add arrows, boxes, text or numbers, press `Enter` to copy, then paste it into your chat. On macOS, open **System Settings > Privacy & Security** and click **Open Anyway** the first time, then allow Screen Recording. No installation needed. Click **English** in Settings to switch the language.
 
 ---
 
