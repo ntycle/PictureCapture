@@ -1,7 +1,8 @@
-UNICAP 1.1.0 - Chụp, đánh dấu, dán vào chat
+UNICAP 1.3.0 - Chụp, đánh dấu, dán vào chat
 
 1. Mở UniCap.exe (chạy ở khay hệ thống, cạnh đồng hồ).
 2. Nhấn Ctrl+Shift+Z, kéo chuột chọn vùng.
+   Muốn chụp cả một cửa sổ: rê chuột tới cửa sổ đó cho sáng lên rồi nhấp một cái.
 3. Vẽ mũi tên, khung, chữ... rồi nhấn Enter để chép.
 4. Nhấn Ctrl+V trong ô chat.
 

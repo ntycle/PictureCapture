@@ -7,7 +7,7 @@
 **Chụp màn hình, đánh dấu, dán vào chat.**<br>
 Miễn phí, nhỏ gọn, không cần cài đặt.
 
-![Phiên bản](https://img.shields.io/badge/phi%C3%AAn_b%E1%BA%A3n-1.1.0-1E88E5)
+![Phiên bản](https://img.shields.io/badge/phi%C3%AAn_b%E1%BA%A3n-1.3.0-1E88E5)
 ![Windows](https://img.shields.io/badge/Windows-10_%7C_11-0078D4)
 ![macOS](https://img.shields.io/badge/macOS-beta-555555)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-beta-E95420)
@@ -35,7 +35,7 @@ Bản macOS và Linux đang thử nghiệm. Bản macOS đã chạy thử trên 
 ## Cách dùng
 
 1. **Mở ứng dụng.** Giải nén file tải về, rồi mở `UniCap.exe` (Windows) hoặc nhấp đúp `UniCap` (macOS, Linux). Trên macOS, xem [cách mở lần đầu](#mở-lần-đầu-trên-macos).
-2. **Chụp.** Nhấn `Ctrl+Shift+Z`, kéo chuột chọn vùng.
+2. **Chụp.** Nhấn `Ctrl+Shift+Z`, kéo chuột chọn vùng, hoặc nhấp vào một cửa sổ để chụp cả cửa sổ đó.
 3. **Đánh dấu.** Thêm mũi tên, khung, chữ, số thứ tự...
 4. **Gửi.** Nhấn `Enter` để chép, rồi `Ctrl+V` vào ô chat (macOS: `Cmd+V`).
 
@@ -49,6 +49,7 @@ macOS chặn ứng dụng chưa đăng ký với Apple và yêu cầu cấp quy�
 
 ## Tính năng
 
+- **Chụp một vùng, một cửa sổ** hoặc cả màn hình
 - **Đánh dấu:** mũi tên, đường thẳng, khung, elip, bút vẽ, bút dạ quang, chữ
 - **Đánh số tự động** 1, 2, 3 để hướng dẫn từng bước
 - **Làm mờ** số điện thoại, email, địa chỉ
@@ -92,6 +93,13 @@ Bấm **Allow** ở lần chụp đầu tiên. Riêng Ubuntu 22.04 hỏi **Share
 </details>
 
 <details>
+<summary><b>Trên Linux, nhấp vào cửa sổ mà không chọn được?</b></summary>
+<br>
+
+Phiên Wayland không cho ứng dụng biết vị trí các cửa sổ, nên bạn kéo chuột để chọn vùng. Tính năng này dùng được ở phiên Xorg: khi đăng nhập, trên Linux Mint chọn phiên không có chữ "Wayland", trên Ubuntu 22.04 và 24.04 chọn **Ubuntu on Xorg**. Ubuntu 26.04 chỉ có Wayland.
+</details>
+
+<details>
 <summary><b>Ảnh lưu ở đâu?</b></summary>
 <br>
 
@@ -116,6 +124,14 @@ Trên thanh tiêu đề của cửa sổ Cài đặt.
 
 ## Có gì mới
 
+**1.3.0** (26/12/2026)
+
+- Chụp cả một cửa sổ: rê chuột cho cửa sổ sáng lên rồi nhấp một cái (trên Linux cần phiên Xorg)
+- Chữ ghi chú sắc nét hơn, viền quanh chữ mỏng hơn
+- Khung, đường thẳng và mũi tên ngang dọc có mép rõ, không còn viền mờ
+- Vẽ mượt hơn trên màn hình lớn, tốn ít bộ nhớ hơn khi chụp
+- Bản Windows hiện màn hình chụp nhanh hơn ở lần chụp đầu tiên
+
 **1.1.0** (25/12/2026)
 
 - Thêm bản cho macOS, Ubuntu và Linux Mint (beta)
@@ -127,7 +143,7 @@ Trên thanh tiêu đề của cửa sổ Cài đặt.
 
 ## English
 
-UniCap is a small, free screenshot tool for Windows 10/11, with beta versions for macOS, Ubuntu and Linux Mint. Press `Ctrl+Shift+Z`, select an area, add arrows, boxes, text or numbers, press `Enter` to copy, then paste it into your chat. On macOS, open **System Settings > Privacy & Security** and click **Open Anyway** the first time, then allow Screen Recording. No installation needed. Click **English** in Settings to switch the language.
+UniCap is a small, free screenshot tool for Windows 10/11, with beta versions for macOS, Ubuntu and Linux Mint. Press `Ctrl+Shift+Z`, select an area or click a window, add arrows, boxes, text or numbers, press `Enter` to copy, then paste it into your chat. On macOS, open **System Settings > Privacy & Security** and click **Open Anyway** the first time, then allow Screen Recording. No installation needed. Click **English** in Settings to switch the language.
 
 ---
 
