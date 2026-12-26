@@ -7,7 +7,7 @@
 **Chụp màn hình, đánh dấu, dán vào chat.**<br>
 Miễn phí, nhỏ gọn, không cần cài đặt.
 
-![Phiên bản](https://img.shields.io/badge/phi%C3%AAn_b%E1%BA%A3n-1.3.0-1E88E5)
+![Phiên bản](https://img.shields.io/badge/phi%C3%AAn_b%E1%BA%A3n-1.3.1-1E88E5)
 ![Windows](https://img.shields.io/badge/Windows-10_%7C_11-0078D4)
 ![macOS](https://img.shields.io/badge/macOS-beta-555555)
 ![Ubuntu](https://img.shields.io/badge/Ubuntu-beta-E95420)
@@ -57,7 +57,7 @@ macOS chặn ứng dụng chưa đăng ký với Apple và yêu cầu cấp quy�
 - **Lưu ảnh PNG** khi cần giữ lại
 - **Đổi phím tắt** theo ý bạn
 - **Tiếng Việt và tiếng Anh**
-- **Gọn nhẹ:** viết bằng Rust, bản Windows chỉ khoảng 0,5 MB sau khi giải nén. Chép cả thư mục sang máy khác, cài đặt vẫn giữ nguyên
+- **Gọn nhẹ:** viết bằng Rust, bản Windows chỉ khoảng 0,4 MB sau khi giải nén. Chép cả thư mục sang máy khác, cài đặt vẫn giữ nguyên
 
 ## Phím tắt khi đang chụp
 
@@ -68,6 +68,7 @@ macOS chặn ứng dụng chưa đăng ký với Apple và yêu cầu cấp quy�
 | `Ctrl+Z` / `Ctrl+Y` | Hoàn tác / làm lại |
 | `Ctrl+A` | Chọn cả màn hình |
 | `1` đến `9`, `0` | Đổi công cụ |
+| Mũi tên, `Home`, `End` khi gõ chữ | Dời con trỏ; giữ `Shift` để bôi đen |
 | Giữ `Shift` khi vẽ | Hình vuông, hình tròn, đường thẳng ngay ngắn |
 | Lăn chuột | Đổi độ dày nét, cỡ chữ |
 | `Esc` | Thoát |
@@ -123,6 +124,12 @@ Trên thanh tiêu đề của cửa sổ Cài đặt.
 </details>
 
 ## Có gì mới
+
+**1.3.1** (26/12/2026)
+
+- Sửa chữ ở giữa câu: nhấp vào chỗ cần sửa, kéo để bôi đen, nhấp đúp để bôi cả từ, dùng được phím mũi tên, Home, End và Delete
+- Chữ trên nền tối sạch và nét hơn: viền quanh chữ chỉ hiện khi màu chữ gần giống màu nền
+- File Windows nhẹ hơn, còn khoảng 0,4 MB
 
 **1.3.0** (26/12/2026)
 

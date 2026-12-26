@@ -1,4 +1,4 @@
-UNICAP 1.3.0 - Chụp, đánh dấu, dán vào chat
+UNICAP 1.3.1 - Chụp, đánh dấu, dán vào chat
 
 1. Mở UniCap.exe (chạy ở khay hệ thống, cạnh đồng hồ).
 2. Nhấn Ctrl+Shift+Z, kéo chuột chọn vùng.
@@ -22,7 +22,8 @@ Delete                Xoá hình đang chọn (công cụ 1)
 Esc                   Thoát
 
 Khi gõ chữ: Enter để xong, Shift+Enter để xuống dòng.
-Nhấp lại vào chữ (công cụ 8) để sửa.
+Nhấp vào chữ (công cụ 8) để sửa ngay tại chỗ đó, kéo để bôi đen, nhấp đúp để bôi cả từ.
+Dùng được mũi tên, Home, End, Delete; giữ Shift để bôi đen, giữ Ctrl để nhảy cả từ, Ctrl+A để bôi hết.
 
 ĐỔI PHÍM TẮT: nhấp phải biểu tượng ở khay > Cài đặt > Đổi phím.
 ENGLISH: Cài đặt > nút "English" để chuyển giao diện sang tiếng Anh.
